@@ -4,7 +4,7 @@ import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
 import android.os.Handler;
-import android.widget.Button;
+import android.widget.ImageButton;
 import android.widget.ImageView;
 
 import androidx.activity.EdgeToEdge;
@@ -21,7 +21,7 @@ public class MainActivity extends AppCompatActivity {
 
     private static final int REQUEST_CODE_IMAGENS = 100;
     private ImageView bannerImageView;
-    private Button btnSelecionarImagens;
+    private ImageButton btnSelecionarImagens;
     private List<Uri> listaImagens = new ArrayList<>();
     private int imagemAtual = 0;
     private Handler handler = new Handler();
@@ -54,6 +54,14 @@ public class MainActivity extends AppCompatActivity {
                 }
             }
         };
+
+        new Handler().postDelayed(new Runnable() {
+            @Override
+            public void run() {
+                btnSelecionarImagens.setAlpha(30);
+                btnSelecionarImagens.setBackgroundColor(R.color.metalic_blue_transparent);
+            }
+        },10000);
     }
 
     private void abrirGaleria() {
@@ -61,7 +69,7 @@ public class MainActivity extends AppCompatActivity {
         intent.setType("image/*");
         intent.putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true);
         intent.addCategory(Intent.CATEGORY_OPENABLE);
-        startActivityForResult(Intent.createChooser(intent, "Selecione imagens"), REQUEST_CODE_IMAGENS);
+        startActivityForResult(Intent.createChooser(intent, "Selecione as imagens"), REQUEST_CODE_IMAGENS);
     }
 
 

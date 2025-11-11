@@ -9,4 +9,28 @@
     <string name="invalid_username">Not a valid username</string>
     <string name="invalid_password">Password must be >5 characters</string>
     <string name="login_failed">"Login failed"</string>
+
+    <string name="fake_info">
+        "
+        Marca: Yamaha
+        Modelo: MT-07
+        Ano/Modelo: 2021/2022
+        Categoria: Naked
+        Motor: 2 cilindros, 4 tempos, DOHC, refrigeração líquida
+        Cilindrada: 689 cc
+        Potência máxima: 74,8 cv a 8.750 rpm
+        Torque máximo: 6,8 kgf.m a 6.500 rpm
+        Transmissão: 6 marchas
+        Partida: Elétrica
+        Combustível: Gasolina
+        Capacidade do tanque: 14 litros
+        Peso: Aproximadamente 183 kg (em ordem de marcha)
+        Altura do assento: 805 mm
+        Suspensão dianteira: Garfo telescópico
+        Suspensão traseira: Monoamortecida
+        Freios: ABS de série (dianteiro e traseiro)
+        Pneus: Dianteiro 120/70 R17 | Traseiro 180/55 R17
+        Painel: 100% digital
+        Consumo médio: ~22 km/l (varia conforme uso)"
+    </string>
 </resources>
