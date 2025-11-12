@@ -1,5 +1,6 @@
 package com.jss.motoreviso.login;
 
+import android.annotation.SuppressLint;
 import android.content.ContentValues;
 import android.content.Context;
 import android.database.Cursor;
@@ -60,4 +61,20 @@ public class BancoHelperLogin extends SQLiteOpenHelper {
         db.close();
         return existe;
     }
+
+    @SuppressLint("Range")
+    public int getUserId(String usuario) {
+        SQLiteDatabase db = this.getReadableDatabase();
+        Cursor cursor = db.rawQuery("SELECT id FROM usuarios WHERE usuario = ?", new String[]{usuario});
+
+        int userId = -1;
+        if (cursor.moveToFirst()) {
+            userId = cursor.getInt(cursor.getColumnIndex("id"));
+        }
+
+        cursor.close();
+        db.close();
+        return userId;
+    }
+
 }
