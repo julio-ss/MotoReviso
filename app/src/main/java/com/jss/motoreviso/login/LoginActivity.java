@@ -115,7 +115,6 @@ public class LoginActivity extends AppCompatActivity {
             // Envia os caminhos para a MainActivity
             Intent actMain = new Intent(LoginActivity.this, MainActivity.class);
             actMain.putStringArrayListExtra("listaImagens", listaCaminhos);
-            actMain.putExtra("userId", userId);
             actMain.putExtra("usuario", usuario);
             startActivity(actMain);
             finish();

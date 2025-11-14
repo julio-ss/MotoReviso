@@ -6,6 +6,7 @@ import android.content.Context;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
+import android.util.Log;
 
 public class BancoHelperLogin extends SQLiteOpenHelper {
 
@@ -62,8 +63,12 @@ public class BancoHelperLogin extends SQLiteOpenHelper {
         return existe;
     }
 
-    @SuppressLint("Range")
     public int getUserId(String usuario) {
+        if (usuario == null || usuario.isEmpty()) {
+            Log.e("BancoHelperLogin", "getUserId: usuário nulo ou vazio");
+            return -1;
+        }
+
         SQLiteDatabase db = this.getReadableDatabase();
         Cursor cursor = db.rawQuery("SELECT id FROM usuarios WHERE usuario = ?", new String[]{usuario});
 
@@ -76,5 +81,4 @@ public class BancoHelperLogin extends SQLiteOpenHelper {
         db.close();
         return userId;
     }
-
 }

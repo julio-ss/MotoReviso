@@ -1,0 +1,94 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView5">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvMarca"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Marca:"
+                android:textColor="@color/white"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/tvModelo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Modelo:"
+                android:textColor="@color/white"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/tvAnoModelo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ano/Modelo:"
+                android:textColor="@color/white"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/tvCategoria"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Categoria:"
+                android:textColor="@color/white"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/tvMotor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Motor:"
+                android:textColor="@color/white"
+                android:textSize="20sp" />
+
+            <!-- Campos adicionais -->
+            <TextView android:id="@+id/tvCilindrada" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cilindrada:" android:textColor="@color/white" android:textSize="20sp" />
+            <TextView android:id="@+id/tvPotenciaMaxima" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Potência Máxima:" android:textColor="@color/white" android:textSize="20sp" />
+            <TextView android:id="@+id/tvTorqueMaximo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Torque Máximo:" android:textColor="@color/white" android:textSize="20sp" />
+            <TextView android:id="@+id/tvTransmissao" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Transmissão:" android:textColor="@color/white" android:textSize="20sp" />
+            <TextView android:id="@+id/tvPartida" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Partida:" android:textColor="@color/white" android:textSize="20sp" />
+            <TextView android:id="@+id/tvCombustivel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Combustível:" android:textColor="@color/white" android:textSize="20sp" />
+            <TextView android:id="@+id/tvCapacidadeTanque" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Capacidade do Tanque:" android:textColor="@color/white" android:textSize="20sp" />
+            <TextView android:id="@+id/tvPeso" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Peso:" android:textColor="@color/white" android:textSize="20sp" />
+            <TextView android:id="@+id/tvAlturaAssento" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Altura do Assento:" android:textColor="@color/white" android:textSize="20sp" />
+            <TextView android:id="@+id/tvSuspensaoDianteira" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Suspensão Dianteira:" android:textColor="@color/white" android:textSize="20sp" />
+            <TextView android:id="@+id/tvSuspensaoTraseira" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Suspensão Traseira:" android:textColor="@color/white" android:textSize="20sp" />
+            <TextView android:id="@+id/tvFreios" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Freios:" android:textColor="@color/white" android:textSize="20sp" />
+            <TextView android:id="@+id/tvPneus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pneus:" android:textColor="@color/white" android:textSize="20sp" />
+            <TextView android:id="@+id/tvPainel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Painel:" android:textColor="@color/white" android:textSize="20sp" />
+            <TextView android:id="@+id/tvConsumoMedio" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Consumo Médio:" android:textColor="@color/white" android:textSize="20sp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Informações"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -106,7 +106,9 @@ public class CadastroActivity extends AppCompatActivity {
             if(db.cadastrarUsuario(usuario, senha, confirmacaoSenha)){
                 Toast.makeText(this, "Cadastro realizado com sucesso!", Toast.LENGTH_SHORT).show();
                 finish();
+
                 Intent actMain = new Intent(CadastroActivity.this, MainActivity.class);
+                actMain.putExtra("usuario", usuario);
                 startActivity(actMain);
             }
             else {

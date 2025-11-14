@@ -86,7 +86,77 @@ public class DBHelper extends SQLiteOpenHelper {
         return caminhos;
     }
 
-    @Override
+    public UsuarioPersonalizacao getUsuarioPersonalizacao(int userId) {
+        SQLiteDatabase db = this.getReadableDatabase();
+        Cursor cursor = db.query("user_customization", null, "user_id = ?", new String[]{String.valueOf(userId)}, null, null, null);
+
+        UsuarioPersonalizacao up = null;
+        if (cursor.moveToFirst()) {
+            up = new UsuarioPersonalizacao();
+            up.setUserId(userId);
+            up.setMarca(cursor.getString(cursor.getColumnIndex("marca")));
+            up.setModelo(cursor.getString(cursor.getColumnIndex("modelo")));
+            up.setAnoModelo(cursor.getString(cursor.getColumnIndex("ano_modelo")));
+            up.setCategoria(cursor.getString(cursor.getColumnIndex("categoria")));
+            up.setMotor(cursor.getString(cursor.getColumnIndex("motor")));
+            up.setCilindrada(cursor.getString(cursor.getColumnIndex("cilindrada")));
+            up.setPotenciaMaxima(cursor.getString(cursor.getColumnIndex("potencia_maxima")));
+            up.setTorqueMaximo(cursor.getString(cursor.getColumnIndex("torque_maximo")));
+            up.setTransmissao(cursor.getString(cursor.getColumnIndex("transmissao")));
+            up.setPartida(cursor.getString(cursor.getColumnIndex("partida")));
+            up.setCombustivel(cursor.getString(cursor.getColumnIndex("combustivel")));
+            up.setCapacidadeTanque(cursor.getString(cursor.getColumnIndex("capacidade_tanque")));
+            up.setPeso(cursor.getString(cursor.getColumnIndex("peso")));
+            up.setAlturaAssento(cursor.getString(cursor.getColumnIndex("altura_assento")));
+            up.setSuspensaoDianteira(cursor.getString(cursor.getColumnIndex("suspensao_dianteira")));
+            up.setSuspensaoTraseira(cursor.getString(cursor.getColumnIndex("suspensao_traseira")));
+            up.setFreios(cursor.getString(cursor.getColumnIndex("freios")));
+            up.setPneus(cursor.getString(cursor.getColumnIndex("pneus")));
+            up.setPainel(cursor.getString(cursor.getColumnIndex("painel")));
+            up.setConsumoMedio(cursor.getString(cursor.getColumnIndex("consumo_medio")));
+        }
+
+        cursor.close();
+        db.close();
+        return up;
+    }
+
+
+    public void salvarUsuarioPersonalizacao(UsuarioPersonalizacao up) {
+        SQLiteDatabase db = this.getWritableDatabase();
+        ContentValues values = new ContentValues();
+
+        values.put("user_id", up.getUserId());
+        values.put("marca", up.getMarca());
+        values.put("modelo", up.getModelo());
+        values.put("ano_modelo", up.getAnoModelo());
+        values.put("categoria", up.getCategoria());
+        values.put("motor", up.getMotor());
+        values.put("cilindrada", up.getCilindrada());
+        values.put("potencia_maxima", up.getPotenciaMaxima());
+        values.put("torque_maximo", up.getTorqueMaximo());
+        values.put("transmissao", up.getTransmissao());
+        values.put("partida", up.getPartida());
+        values.put("combustivel", up.getCombustivel());
+        values.put("capacidade_tanque", up.getCapacidadeTanque());
+        values.put("peso", up.getPeso());
+        values.put("altura_assento", up.getAlturaAssento());
+        values.put("suspensao_dianteira", up.getSuspensaoDianteira());
+        values.put("suspensao_traseira", up.getSuspensaoTraseira());
+        values.put("freios", up.getFreios());
+        values.put("pneus", up.getPneus());
+        values.put("painel", up.getPainel());
+        values.put("consumo_medio", up.getConsumoMedio());
+
+        int rows = db.update("user_customization", values, "user_id = ?", new String[]{String.valueOf(up.getUserId())});
+        if (rows == 0) {
+            db.insert("user_customization", null, values);
+        }
+
+        db.close();
+    }
+
+        @Override
     public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
         db.execSQL("DROP TABLE IF EXISTS user_customization");
         onCreate(db);

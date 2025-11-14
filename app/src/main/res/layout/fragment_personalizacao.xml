@@ -1,0 +1,209 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="10dp"
+        app:layout_constraintBottom_toTopOf="@+id/btnSalvar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView4">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <EditText
+                android:id="@+id/edtMarca"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Marca"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtModelo"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Modelo"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtAnoModelo"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Ano/Modelo"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtCategoria"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Categoria"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtMotor"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Motor"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtCilindrada"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Cilindrada"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtPotenciaMaxima"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Potência Máxima"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtTorqueMaximo"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Torque Máximo"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtTransmissao"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Transmissão"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtPartida"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Partida"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtCombustivel"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Combustível"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtCapacidadeTanque"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Capacidade do Tanque"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtPeso"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Peso"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtAlturaAssento"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Altura do Assento"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtSuspensaoDianteira"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Suspensão Dianteira"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtSuspensaoTraseira"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Suspensão Traseira"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtFreios"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Freios"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtPneus"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Pneus"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtPainel"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Painel"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/edtConsumoMedio"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Consumo Médio"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnSalvar"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:backgroundTint="@color/white"
+        android:text="Salvar"
+        android:textColor="@color/metalic_blue"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Preencha as informações"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>
